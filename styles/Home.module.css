@@ -1,0 +1,111 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.hero {
+  display: grid;
+  gap: 1.5rem;
+  text-align: center;
+  justify-items: center;
+}
+
+.center {
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding: 3rem;
+  background: radial-gradient(circle at top, rgba(14, 165, 233, 0.25), transparent 60%);
+  border-radius: 24px;
+}
+
+.title {
+  font-size: clamp(2.25rem, 5vw, 3.5rem);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+}
+
+.description {
+  margin: 0;
+  max-width: 36rem;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.code {
+  background: rgba(15, 23, 42, 0.75);
+  border-radius: 0.75rem;
+  padding: 0.25rem 0.75rem;
+  font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+  font-size: 0.95rem;
+}
+
+.grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.card {
+  padding: 1.5rem;
+  border-radius: 1rem;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  background: rgba(15, 23, 42, 0.6);
+  transition: transform 0.25s ease, border 0.25s ease, background 0.25s ease;
+  display: grid;
+  gap: 0.75rem;
+  text-align: left;
+}
+
+.card h2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.card p {
+  margin: 0;
+  opacity: 0.86;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.card span {
+  transition: transform 0.2s ease;
+}
+
+.card:hover,
+.card:focus-visible {
+  background: rgba(14, 165, 233, 0.12);
+  border-color: rgba(14, 165, 233, 0.4);
+  transform: translateY(-4px);
+}
+
+.card:hover span,
+.card:focus-visible span {
+  transform: translateX(4px);
+}
+
+.featureCards {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  margin-top: 1rem;
+}
+
+@media (max-width: 768px) {
+  .container {
+    gap: 3rem;
+  }
+
+  .grid {
+    gap: 1.25rem;
+  }
+
+  .featureCards {
+    gap: 1.25rem;
+  }
+}
