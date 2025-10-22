@@ -1,0 +1,12 @@
+.appShell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.mainContent {
+  flex: 1;
+  width: min(960px, 90vw);
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}

@@ -1,0 +1,12 @@
+.footer {
+  padding: 2rem;
+  text-align: center;
+  border-top: 1px solid rgba(148, 163, 184, 0.25);
+  margin-top: auto;
+  opacity: 0.8;
+  font-size: 0.875rem;
+}
+
+.footer p {
+  margin: 0;
+}
